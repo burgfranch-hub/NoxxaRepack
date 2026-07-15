@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Game - Noxxa Repack</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+
+            <a href="index.html" class="logo">
+                Noxxa Repack
+            </a>
+
+            <nav class="nav-menu">
+                <a href="index.html">Home</a>
+                <a href="games.html">Games</a>
+                <a href="categories.html">Categories</a>
+                <a href="request.html">Request</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero-small">
+
+        <div class="container">
+
+            <h1>Request Game</h1>
+
+            <p>
+                Tidak menemukan game yang kamu cari?
+                Kirim request di bawah.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Form -->
+    <main class="section">
+
+        <div class="container">
+
+            <div class="request-box">
+
+                <form id="requestForm">
+
+                    <input
+                        type="text"
+                        id="gameName"
+                        placeholder="Nama Game"
+                        required
+                    >
+
+                    <input
+                        type="text"
+                        id="platform"
+                        placeholder="Platform (PC, Android, dll)"
+                    >
+
+                    <textarea
+                        id="message"
+                        placeholder="Keterangan tambahan..."
+                        rows="6"
+                    ></textarea>
+
+                    <button type="submit">
+                        Kirim Request
+                    </button>
+
+                </form>
+
+                <div
+                    id="requestSuccess"
+                    class="request-success"
+                >
+                    ✅ Request berhasil dikirim!
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>

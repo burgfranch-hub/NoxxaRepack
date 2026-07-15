@@ -1,0 +1,104 @@
+[
+  {
+  "id": 4,
+  "title": "Forza Horizon 5",
+  "genre": "Racing",
+  "version": "v1.0",
+  "size": "130 GB",
+  "downloads": 1387,
+  "featured": false,
+  "cover": "assets/covers/forza5.avif",
+  "description": "Game balapan open world terbaik.",
+  "screenshots": [
+    "assets/screenshots/forza5-1.jpg",
+    "assets/screenshots/forza5-2.webp"
+  ],
+  "download": "https://example.com/forza5"
+ },
+  {
+    "id": 1,
+    "title": "EA SPORTS FC 26",
+    "genre": "Sports",
+    "version": "v1.0",
+    "size": "45 GB",
+    "downloads": 1250,
+    "featured": false,
+    "cover": "assets/covers/fc26.jpg",
+    "description": "EA SPORTS FC 26 menghadirkan pengalaman sepak bola terbaru dengan grafis yang lebih realistis.",
+    "screenshots": [
+      "assets/screenshots/fc26-1.webp",
+      "assets/screenshots/fc26-2.avif",
+      "assets/screenshots/fc26-3.jpg"
+    ],
+    "download": "https://example.com/fc26"
+  },
+  {
+    "id": 2,
+    "title": "Grand Theft Auto V",
+    "genre": "Open World",
+    "version": "v1.68",
+    "size": "110 GB",
+    "downloads": 5432,
+    "featured": false,
+    "cover": "assets/covers/gta5.jpg",
+    "description": "Jelajahi kota Los Santos dalam dunia open world yang luas.",
+    "screenshots": [
+      "assets/screenshots/gta5-1.jpg",
+      "assets/screenshots/gta5-2.webp",
+      "assets/screenshots/gta5-3.jpg"
+    ],
+    "download": "https://example.com/gta5"
+  },
+  {
+    "id": 3,
+    "title": "Red Dead Redemption 2",
+    "genre": "Adventure",
+    "version": "v1.0",
+    "size": "120 GB",
+    "downloads": 3890,
+    "featured": true,
+    "cover": "assets/covers/rdr2.webp",
+    "description": "Petualangan koboi di dunia terbuka yang sangat detail.",
+    "screenshots": [
+      "assets/screenshots/rdr2-1.jpg",
+      "assets/screenshots/rdr2-2.webp",
+      "assets/screenshots/rdr2-3.jpg"
+    ],
+    "download": "https://example.com/rdr2"
+  }
+  ,{
+    "id": 5,
+    "title": "Fifa 23 Ultimate Edition",
+    "genre": "Sports",
+    "version": "v1.0",
+    "size": "60 GB",
+    "downloads": 3890,
+    "featured": true,
+    "cover": "assets/covers/fifa23.jpg",
+    "description": " a football simulation game developed by EA Sports, widely recognized as the 30th and final installment in the historic EA-FIFA partnership.",
+    "screenshots": [
+      "assets/screenshots/fifa23-1.webp",
+      "assets/screenshots/fifa23-2.avif",
+      "assets/screenshots/fifa23-3.jpg"
+    ],
+    "download": "https://example.com/rdr2"
+  }
+  ,{
+    "id": 6,
+    "title": "Resident Evil Requiem",
+    "genre": "Horror",
+    "version": "v1.0",
+    "size": "73 GB",
+    "downloads": 5058,
+    "featured": true,
+    "cover": "assets/covers/re9.jpg",
+    "description": "Resident Evil Requiem adalah gim horor bertahan hidup yangberfokus pada dampak antargenerasi dari bencana Raccoon City tahun 1998.",
+    "screenshots": [
+      "assets/screenshots/re9-1.jpg",
+      "assets/screenshots/re9-2.webp",
+      "assets/screenshots/re9-3.webp"
+    ],
+    "download": "https://example.com/rdr2"
+  }
+]
+
